@@ -1,0 +1,74 @@
+/* Chapter 1: Solar System Colors */
+.orbit {
+  border: 1px solid rgba(245, 208, 169, 0.16);
+}
+
+.core-orb.sun {
+  background: radial-gradient(circle at 35% 35%, #fff9d6 0%, #ffd166 35%, #f77f00 75%, #d62828 100%);
+  box-shadow: 0 0 42px rgba(255, 209, 102, 0.85), 0 0 85px rgba(247, 127, 0, 0.55);
+  border: 2px solid rgba(255, 249, 214, 0.75);
+}
+
+.planet {
+  box-shadow: inset -3px -3px 6px rgba(0, 0, 0, 0.65);
+}
+
+.planet.mercury {
+  width: 7px; height: 7px;
+  background: radial-gradient(circle at 30% 30%, #d9d9d9, #8d8d8d);
+  box-shadow: 0 0 6px rgba(217, 217, 217, 0.6);
+}
+
+.planet.venus {
+  width: 10px; height: 10px;
+  background: radial-gradient(circle at 30% 30%, #ffe5b4, #d49b54);
+  box-shadow: 0 0 8px rgba(255, 229, 180, 0.6);
+}
+
+.planet.earth {
+  width: 12px; height: 12px;
+  background: radial-gradient(circle at 35% 35%, #7ee8fa 0%, #2b82c9 55%, #1f6f43 85%, #0f2c59 100%);
+  box-shadow: 0 0 12px rgba(126, 232, 250, 0.8);
+}
+
+.planet.mars {
+  width: 9px; height: 9px;
+  background: radial-gradient(circle at 30% 30%, #ff9b71, #c1440e);
+  box-shadow: 0 0 8px rgba(255, 155, 113, 0.65);
+}
+
+.planet.jupiter {
+  width: 18px; height: 18px;
+  background: linear-gradient(180deg, #e3bb76 0%, #d8ca9d 35%, #b5651d 60%, #e3bb76 100%);
+  box-shadow: 0 0 12px rgba(227, 187, 118, 0.6);
+}
+
+.planet.saturn {
+  width: 15px; height: 15px;
+  background: radial-gradient(circle at 35% 35%, #f4e2b8, #c5a869);
+  box-shadow: 0 0 10px rgba(244, 226, 184, 0.6);
+}
+
+.planet.saturn::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 28px;
+  height: 8px;
+  border: 2px solid rgba(244, 226, 184, 0.75);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(-18deg);
+}
+
+.planet.uranus {
+  width: 12px; height: 12px;
+  background: radial-gradient(circle at 30% 30%, #c8f7f5, #6bc5d2);
+  box-shadow: 0 0 10px rgba(107, 197, 210, 0.65);
+}
+
+.planet.neptune {
+  width: 12px; height: 12px;
+  background: radial-gradient(circle at 30% 30%, #7ea8ff, #2e5cb8);
+  box-shadow: 0 0 10px rgba(126, 168, 255, 0.7);
+}

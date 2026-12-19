@@ -1,0 +1,19 @@
+/* Chapter 4: Letter Colors */
+.letter-card {
+  background: #f7f1e7;
+  color: var(--ink);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.65);
+}
+
+.letter-card::before {
+  border: 1px solid rgba(139, 93, 108, 0.18);
+}
+
+.letter-salutation,
+.letter-sign {
+  color: #4a2340;
+}
+
+.letter-body {
+  color: #3f2f42;
+}
